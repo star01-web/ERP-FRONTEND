@@ -1,0 +1,55 @@
+star-erp-frontend/
+├── public/                 # Static assets like favicon, manifest
+├── src/
+│   ├── assets/             # Logos, images, and global styles
+│   │   ├── icon.png        #
+│   │   └── styles/         # Global CSS files
+│   │
+│   ├── Client/             # API configuration and Axios instance
+│   │   └── API.js          # Centralized Axios setup with interceptors
+│   │
+│   ├── Component/          # Global UI components (Reusable)
+│   │   ├── AdminSidebar.jsx #
+│   │   ├── HrSidebar.jsx    #
+│   │   ├── Navbar.jsx      
+│   │   └── common/         # Atomic components (Button, Input, Modal, Loader)
+│   │
+│   ├── Layout/             # Page layouts based on user roles
+│   │   └── RoleBasedLayout.jsx #
+│   │
+│   ├── features/           # CORE MODULES (Feature-based logic)
+│   │   ├── hrm/            # HRM Module
+│   │   │   ├── components/ # HRM specific components
+│   │   │   ├── hooks/      # HRM specific custom hooks
+│   │   │   └── services/   # HRM specific API calls
+│   │   ├── inventory/      # Inventory Module
+│   │   │   ├── components/ # Product/Warehouse modals, forms
+│   │   │   ├── hooks/      
+│   │   │   └── services/   
+│   │   └── sales/          # Sales Module
+│   │
+│   ├── Pages/              # Main Page views for Routing
+│   │   ├── LoginPage.jsx   #
+│   │   ├── inventory/      # Inventory Pages
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── ProductList.jsx
+│   │   │   └── WarehouseList.jsx
+│   │   ├── hrms/           # HRM Pages
+│   │   │   ├── HrDashboard.jsx #
+│   │   │   ├── AddEmp.jsx      #
+│   │   │   └── DailyReport.jsx #
+│   │   └── ResetPassword.jsx   #
+│   │
+│   ├── Router/             # Centralized Routing logic
+│   │   └── MainRouter.jsx  #
+│   │
+│   ├── hooks/              # Global custom hooks (useAuth, useFetch)
+│   ├── store/              # State Management (Redux or Context API)
+│   ├── utils/              # Helper functions (Date formatters, Currency)
+│   ├── App.jsx             # Root Component
+│   ├── main.jsx            # Entry Point
+│   └── index.css           # Tailwind/Global CSS
+│
+├── .env                    # Environment variables (API_URL)
+├── tailwind.config.js      # Tailwind CSS configuration
+└── package.json            # Project dependencies
